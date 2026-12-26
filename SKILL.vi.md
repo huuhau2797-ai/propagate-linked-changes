@@ -54,16 +54,6 @@
 
 - Quote counts, versions and statuses only from the post-edit rescan. A number checked before the last edit is not evidence about the delivered package.
 
-## Available connectors
-
-- [Google Drive](/opt/hatch/connectors/google_drive/CONNECTOR.md) for finding the current copies of a shared package and saving the corrected files.
-
-- [Google Docs](/opt/hatch/connectors/google_docs/CONNECTOR.md) for reading and editing a shared document in place when that preserves its collaboration features.
-
-- Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
-
-- If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
-
 ## Alternatives for better results
 
 - Keep one canonical status file and make every other file point to it instead of restating the status. Fewer copies means fewer places for the next correction to miss.
