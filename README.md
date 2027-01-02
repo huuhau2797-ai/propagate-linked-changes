@@ -1,12 +1,17 @@
 # Propagate Linked Changes
 
-Change one place, sweep every linked copy: indexes, summaries, pointers.
+# You changed it in one place. It lives in twelve.
+
+**Change one fact, sweep every linked copy — indexes, summaries, pointers, all of them.**
+
+Facts don't live in one file. They live in the index, the summary, the pointer, the copy someone made last month. Update the original and the rest keep teaching the old version — confidently, forever, until someone trips over the contradiction.
+
+Every principle here was written after a real task went wrong in a
+working personal AI system, and kept only if it changed later
+decisions. Battle-tested, not brainstormed. Nothing theoretical,
+nothing decorative.
 
 [Đọc bản tiếng Việt](README.vi.md)
-
-## Why this exists
-
-This comes from a working personal AI system, not from theory: each principle here was written after a real task went wrong, then kept only if it changed later decisions. The Vietnamese original is kept alongside so nothing is lost in translation.
 
 ## What's inside
 
@@ -17,16 +22,15 @@ Full content: [docs/principles.md](docs/principles.md).
 
 ## How to use it
 
-Read the sheet before the task, not after. Pick the principles that match your task, apply their checkpoints while working, and note which ones actually changed a decision — those are the ones worth keeping in your own system.
+Load the sheet before the task, not after. Apply its checkpoints
+while working. Keep the principles that actually changed a decision —
+those are the ones worth building your own system on.
 
-## Status
-
-First public edition, content filled and translated from the Vietnamese original. Topics: documentation, consistency, ai-agents.
+One change. Every copy. No survivors.
 
 ## License
 
 MIT. See [LICENSE](LICENSE).
 
-## Acknowledgment
-
-These principles were distilled from published research and open-source projects, then rewritten and tested in a working personal AI system.
+*Battle-tested in a working personal AI system, where every
+principle was written after a real task went wrong.*
